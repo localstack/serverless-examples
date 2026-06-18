@@ -16,7 +16,7 @@
     "test:e2e": "jest --config ./test/jest-e2e.json"
   },
   "dependencies": {
-    "@nestjs/common": "^5.4.0",
+    "@nestjs/common": "^11.1.27",
     "@nestjs/core": "^5.4.0",
     "aws-serverless-express": "^3.3.5",
     "reflect-metadata": "^0.1.12",
