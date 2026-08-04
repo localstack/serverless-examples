@@ -1,2 +1,2 @@
-cryptography==2.3
+cryptography==50.0.0
 PyJWT==1.6.4
